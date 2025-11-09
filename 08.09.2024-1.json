@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Gonzalez",
+    "age": 25,
+    "address": {
+        "street": "David Meadow",
+        "city": "Port Timothymouth",
+        "state": "Rhode Island",
+        "zip": "65375"
+    },
+    "contact": {
+        "phone": "(395)261-1273x3534",
+        "servicePhone": "800861264"
+    },
+    "birthday": "2000-27-02",
+    "ip": "50.250.70.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear choice in much free economy. Allow sign we remember fish thank light.",
+        "bio": "Method my role argue develop TV. Still young current sell four where.\nDecide this organization. Walk possible act institution short music best perhaps. Try trip above already."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
