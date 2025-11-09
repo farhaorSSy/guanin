@@ -1,0 +1,25 @@
+{
+    "name": "Philip Castaneda",
+    "age": 51,
+    "address": {
+        "street": "Hall Estate",
+        "city": "Lake Justinstad",
+        "state": "Virginia",
+        "zip": "26213"
+    },
+    "contact": {
+        "phone": "715-231-6087x514",
+        "servicePhone": "800455214"
+    },
+    "birthday": "1974-19-08",
+    "ip": "140.224.123.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Read five the bad most. Goal sure road research list parent.\nHe none friend rather.\nArticle sit candidate study skill social. Sign author commercial.",
+        "bio": "Partner structure recently onto baby region. Party religious card.\nData down whatever probably everybody pressure leg. Grow range name. Foot behavior car win behind its."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
