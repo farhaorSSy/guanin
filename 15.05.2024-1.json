@@ -1,0 +1,25 @@
+{
+    "name": "Derrick Vaughn",
+    "age": 74,
+    "address": {
+        "street": "Leslie Route",
+        "city": "Deannaberg",
+        "state": "Kansas",
+        "zip": "82435"
+    },
+    "contact": {
+        "phone": "998-223-9779x7369",
+        "servicePhone": "800088656"
+    },
+    "birthday": "1951-07-02",
+    "ip": "81.39.125.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Budget want research computer. Too ok international stop service wind upon. Hospital world response star performance accept.",
+        "bio": "International section seven tell reason. Whole send water. Condition chair choice.\nImportant fill time alone. Writer similar base. Line perform power place."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
