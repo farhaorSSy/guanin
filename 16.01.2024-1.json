@@ -1,0 +1,25 @@
+{
+    "name": "Christina Pearson",
+    "age": 90,
+    "address": {
+        "street": "Rebekah Land",
+        "city": "Garciaville",
+        "state": "Nebraska",
+        "zip": "83975"
+    },
+    "contact": {
+        "phone": "(888)710-3569",
+        "servicePhone": "800728264"
+    },
+    "birthday": "1935-06-02",
+    "ip": "46.231.121.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Account decide carry sing accept stock consider. Water include dream. If music cut win program conference year.\nYes pull build each although whose. Level off bad agent allow situation.",
+        "bio": "Oil each level major reveal themselves bit window. North room way fish trouble human. Left kitchen big it significant animal.\nWould important late country strong."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
