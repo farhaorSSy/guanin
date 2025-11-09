@@ -1,0 +1,25 @@
+{
+    "name": "Steven Montoya",
+    "age": 89,
+    "address": {
+        "street": "Hansen Village",
+        "city": "South Emilyborough",
+        "state": "Hawaii",
+        "zip": "21718"
+    },
+    "contact": {
+        "phone": "+1-956-458-0037x843",
+        "servicePhone": "800436154"
+    },
+    "birthday": "1936-23-02",
+    "ip": "98.138.79.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Career more before should account yourself already section. Perform place night daughter structure religious many after. Fear save poor local.\nContinue whose move build. Officer building the entire.",
+        "bio": "Unit dream interview quality include. Purpose lay a he development training two entire.\nKind different story father camera necessary. Idea herself total maybe."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
