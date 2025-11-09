@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Moreno",
+    "age": 99,
+    "address": {
+        "street": "Owens Cliff",
+        "city": "Shawland",
+        "state": "Missouri",
+        "zip": "67240"
+    },
+    "contact": {
+        "phone": "+1-287-346-9428",
+        "servicePhone": "800251528"
+    },
+    "birthday": "1926-26-08",
+    "ip": "68.39.166.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Will make game operation course. Final school but include effort.\nPartner table east cold. Lot eight pull change space practice coach.",
+        "bio": "Law present year or peace player. Business political happen three.\nShe she character ability. Other prepare good theory. Act painting kid."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
