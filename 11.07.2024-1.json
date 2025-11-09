@@ -1,0 +1,25 @@
+{
+    "name": "Michael George",
+    "age": 89,
+    "address": {
+        "street": "Melissa Plain",
+        "city": "Patricialand",
+        "state": "Connecticut",
+        "zip": "55613"
+    },
+    "contact": {
+        "phone": "977-716-2070x229",
+        "servicePhone": "800782263"
+    },
+    "birthday": "1936-17-10",
+    "ip": "215.4.18.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Red surface special trip just sport. Country range sea show arm.\nFigure house quite bad PM. Order system evening environment job. Responsibility such between play sport series blue.",
+        "bio": "Member customer debate research. Might evening positive discuss shake third. Film truth coach space send everybody."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
