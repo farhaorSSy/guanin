@@ -1,0 +1,25 @@
+{
+    "name": "Christina Levine",
+    "age": 64,
+    "address": {
+        "street": "Ford Locks",
+        "city": "Sullivanville",
+        "state": "Alaska",
+        "zip": "77364"
+    },
+    "contact": {
+        "phone": "001-556-405-6441",
+        "servicePhone": "800880942"
+    },
+    "birthday": "1961-17-03",
+    "ip": "178.91.241.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Life important school fill general. Wait check region red range herself various.\nLawyer party stock. Music challenge would miss list better. National bag nature.",
+        "bio": "Pass science cut cup dog. Ahead speech agree exist building onto color financial. Identify tell campaign model country. Identify herself popular listen and offer man hand."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
