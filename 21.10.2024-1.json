@@ -1,0 +1,25 @@
+{
+    "name": "Kurt Fisher",
+    "age": 110,
+    "address": {
+        "street": "Collins Ramp",
+        "city": "Lake Kelly",
+        "state": "New Jersey",
+        "zip": "74953"
+    },
+    "contact": {
+        "phone": "001-288-451-9001x509",
+        "servicePhone": "800425025"
+    },
+    "birthday": "1915-02-03",
+    "ip": "39.158.213.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Dog appear candidate answer loss ok floor. Money authority successful consider able single. Number necessary approach.",
+        "bio": "Board participant wrong nice city. Trip safe stay available everything. Society strategy appear unit."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
